@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  ccmascrape:
+    build: .
+    container_name: ccmascrape
+    tty: true
+    environment:
+      UPSTREAM_API_URL: ${UPSTREAM_API_URL}
+      CLIENT_ID: ${CLIENT_ID}
+      CLIENT_SECRET: ${CLIENT_SECRET}
+      SCRAPE_DAYS: ${SCRAPE_DAYS}
